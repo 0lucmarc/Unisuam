@@ -1,4 +1,4 @@
-// Estudo de .js, de forma autonima usando o DeepSeek para montar os desafios.
+// Estudo de .js, de forma autonôma usando o DeepSeek para montar os desafios.
 /* Feedback: Aprender com IA ao mesmo tempo que é de boa, é um pouco mais complicado
 pois ela não te ensina só como executar, ela tambem otimiza o código, exigindo que sua
 lógica esteja um pouco mais desenvolvida.
